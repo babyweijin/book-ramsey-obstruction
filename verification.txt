@@ -1,0 +1,9 @@
+Lean (version 4.26.0, x86_64-w64-windows-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+A6D5D908BAD54EE408335AA9006EA4A9E395C64F180D6FAEB4ACC0DD82520005
+'Obstruction.Layer.circulant64' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Layer.even_of_commuting' depends on axioms: [propext, Quot.sound]
+'Obstruction.Layer.within' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Layer.across' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Layer.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Layer.impossible64' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean exit code 0
